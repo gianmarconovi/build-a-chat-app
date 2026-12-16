@@ -1,6 +1,8 @@
 import http from 'http';
 import fs from 'fs';
-import { WebSocketServer } from 'ws';
+import path from 'path';
+import { fileURLToPath } from 'url';
+import { WebSocketServer, WebSocket } from 'ws';
 
 const PORT = 3001;
 
